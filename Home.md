@@ -45,4 +45,3 @@
 3. Sur la page Emploi du temps :
    - Vous verrez la semaine en cours affichée par défaut.
    - Les cours sont organisés par journée et heure
----
