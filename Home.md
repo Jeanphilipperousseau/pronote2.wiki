@@ -42,7 +42,7 @@
 1. Une fois connecté à Pronote, localisez et cliquez sur l’onglet **"Vie scolaire"** dans le menu principal.  
 2. Appuyer sur bouton emploi du temps
 <img width="1331" alt="emploisdutemps" src="https://github.com/user-attachments/assets/46ef859a-05af-4d86-b83e-8a233a657e58">
-3. Sur la page **Emploi du temps** :
+3. Sur la page Emploi du temps :
    - Vous verrez la semaine en cours affichée par défaut.
-   - Les cours sont organisés par journée et heu 
+   - Les cours sont organisés par journée et heure
 ---
